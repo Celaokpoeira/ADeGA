@@ -1,0 +1,13 @@
+# Arquivos e pastas do PyInstaller
+/dist/
+/build/
+*.spec
+
+# Arquivos do Python
+__pycache__/
+*.pyc
+
+# Arquivos de dados (Opcional, mas recomendado para evitar grandes uploads de dados pessoais)
+# Se você quiser que o JSON inicial seja enviado, remova a linha abaixo.
+# Se você quer que o JSON (com os dados das suas vendas) não seja enviado, mantenha-o.
+adega_data.json
